@@ -35,19 +35,19 @@ class _HomeScreenState extends State<HomeScreen> {
       context: context,
       builder: (context) => AlertDialog(
         title: const Text('About'),
-        content: const Column(
-          mainAxisSize: MainAxisSize.min,
-          children: [
-            CircleAvatar(
-              radius: 38,
-              backgroundColor: Color(0xFF0D47A1),
-              child: Icon(Icons.person, size: 44, color: Colors.white),
-            ),
-            SizedBox(height: 12),
-            Text('Student Name: Malla Rejina'),
-            Text('Student ID: 2025991039'),
-          ],
-        ),
+       content: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          CircleAvatar(
+            radius: 38,
+            backgroundImage: AssetImage('assets/images/png.1.jpeg'),
+            backgroundColor: Color(0xFF0D47A1),
+          ),
+          SizedBox(height: 12),
+          Text('Student Name: Malla Rejina'),
+          Text('Student ID: 2025991039'),
+        ],
+      ),
         actions: [
           TextButton(
             onPressed: () => Navigator.pop(context),
